@@ -5,9 +5,16 @@
     <link>https://jooojub.github.io</link>
     <description>Jooojub's Blog</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:19:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:24:50 GMT</lastBuildDate>
     <atom:link href="https://jooojub.github.io/rss.xml" rel="self" type="application/rss+xml" />
     
+    <item>
+      <title>Daily Briefing</title>
+      <link>https://jooojub.github.io/insights/content/2026-12-01-AI-web-summary</link>
+      <description><![CDATA[Nov 30, 2026 — 33 AI articles summarized]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://jooojub.github.io/insights/content/2026-12-01-AI-web-summary</guid>
+    </item>
     <item>
       <title>Daily Briefing</title>
       <link>https://jooojub.github.io/insights/content/2026-11-30-AI-web-summary</link>
