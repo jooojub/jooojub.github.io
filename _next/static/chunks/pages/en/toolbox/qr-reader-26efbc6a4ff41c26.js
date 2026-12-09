@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[79028],{40015:function(n,u,_){"use strict";_.r(u);var e=_(32266);u.default=e.Z},85132:function(n,u,_){(window.__NEXT_P=window.__NEXT_P||[]).push(["/en/toolbox/qr-reader",function(){return _(40015)}])}},function(n){n.O(0,[21732,38751,32266,49774,92888,40179],function(){return n(n.s=85132)}),_N_E=n.O()}]);
