@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[56124],{17307:function(n,u,t){"use strict";t.r(u);var _=t(76461);u.default=_.Z},34323:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/en/toolbox/calculators",function(){return t(17307)}])}},function(n){n.O(0,[21732,38751,76461,49774,92888,40179],function(){return n(n.s=34323)}),_N_E=n.O()}]);
