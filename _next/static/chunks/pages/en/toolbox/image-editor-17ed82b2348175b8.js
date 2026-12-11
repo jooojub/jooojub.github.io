@@ -1,1 +1,0 @@
-(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[27419],{2052:function(n,u,t){"use strict";t.r(u);var _=t(98266);u.default=_.Z},67553:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/en/toolbox/image-editor",function(){return t(2052)}])}},function(n){n.O(0,[21732,10786,5958,38751,5301,98266,49774,92888,40179],function(){return n(n.s=67553)}),_N_E=n.O()}]);

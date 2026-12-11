@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[45939],{3406:function(n,u,o){"use strict";o.r(u);var _=o(69070);u.default=_.Z},61457:function(n,u,o){(window.__NEXT_P=window.__NEXT_P||[]).push(["/toolbox/color-picker",function(){return o(3406)}])}},function(n){n.O(0,[21732,38751,69070,49774,92888,40179],function(){return n(n.s=61457)}),_N_E=n.O()}]);
