@@ -10,14 +10,14 @@
   </url>
   <url>
     <loc>https://jooojub.github.io/en</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jooojub.github.io/en"/>
   </url>
   <url>
     <loc>https://jooojub.github.io/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jooojub.github.io/en"/>
@@ -31,13 +31,13 @@
   </url>
   <url>
     <loc>https://jooojub.github.io/snippets</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/snippets"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/snippets"/>
   </url>
   <url>
     <loc>https://jooojub.github.io/tags</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/tags"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/tags"/>
   </url>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://jooojub.github.io/snippets/books</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/snippets/books"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/snippets/books"/>
   </url>
@@ -4221,6 +4221,16 @@
     <image:image>
       <image:loc>https://jooojub.github.io/assets/snippets/location/91841096f32a8471830defbcf5c099ba.jpg</image:loc>
       <image:title>대부도맛집 해솔낙지</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jooojub.github.io/snippets/content/2026-12-18-books-the-midnight-library</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/snippets/content/2026-12-18-books-the-midnight-library"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/snippets/content/2026-12-18-books-the-midnight-library"/>
+    <image:image>
+      <image:loc>https://jooojub.github.io/assets/snippets/books/the-midnight-library.jpg</image:loc>
+      <image:title>미드나잇 라이브러리</image:title>
     </image:image>
   </url>
   <url>
