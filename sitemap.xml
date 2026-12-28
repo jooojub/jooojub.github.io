@@ -17,14 +17,14 @@
   </url>
   <url>
     <loc>https://jooojub.github.io/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jooojub.github.io/en"/>
   </url>
   <url>
     <loc>https://jooojub.github.io/posts</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/posts"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/posts"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jooojub.github.io/en/posts"/>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://jooojub.github.io/tags</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/tags"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/tags"/>
   </url>
@@ -71,7 +71,7 @@
   </url>
   <url>
     <loc>https://jooojub.github.io/posts/aosp</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/posts/aosp"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/posts/aosp"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jooojub.github.io/en/posts/aosp"/>
@@ -903,6 +903,16 @@
     <image:image>
       <image:loc>https://jooojub.github.io/assets/posts/linux/linux-drm-05-prime-dma-buf.png</image:loc>
       <image:title>Linux DRM - PRIME과 dma-buf로 버퍼 공유하기</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jooojub.github.io/posts/content/2026-12-28-post-porting-halium-7.1-to-samsung-galaxy-note-8.0</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jooojub.github.io/posts/content/2026-12-28-post-porting-halium-7.1-to-samsung-galaxy-note-8.0"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jooojub.github.io/posts/content/2026-12-28-post-porting-halium-7.1-to-samsung-galaxy-note-8.0"/>
+    <image:image>
+      <image:loc>https://jooojub.github.io/assets/posts/aosp/porting-ubuntu-touch-to-samsung-galaxy-note-8.0.png</image:loc>
+      <image:title>Porting Halium 7.1 to Samsung Galaxy Note 8.0 (n5110)</image:title>
     </image:image>
   </url>
   <url>
